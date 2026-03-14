@@ -1,0 +1,15 @@
+spring:
+  datasource:
+    username: workout_log
+    password: workout_log
+    url: jdbc:mysql://localhost:3306/workout_log
+    
+  jpa: 
+    hibernate:
+      ddl-auto: none
+    show-sql: true
+    defer-datasource-initialization: true
+  sql:   
+    init:
+      mode: always
+      
